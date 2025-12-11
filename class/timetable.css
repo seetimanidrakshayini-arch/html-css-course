@@ -1,0 +1,38 @@
+.timetable{
+    width:90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: white;
+    background-color: black;
+
+}
+.title{
+    
+    text-align:center;
+    margin-bottom: 10px;
+
+}
+body{
+ 
+    display:flex;
+     justify-content: center;
+}
+.timetable th,.timetable td{
+    border:1px solid black;
+    padding:12px;
+    text-align:center;
+   
+
+}
+.break{
+    background-color: brown;
+    font-weight:900;
+}
+.Lanchbreak{
+    background-color: rgba(137, 43, 226, 0.819);
+    font-weight:900;
+}
+#h2{
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            height: 100%;
+            width: 100%;
+            background-color: rgb(212, 190, 190);
+           
+            padding: 20px;
+            display: flex;
+           text-align: center;
+           align-content: center;
+            margin:0 auto;
+
+        }
+        .box{
+            height: 300px;
+            width: 500px;
+            background-color: aqua;
+            border:1px solid black;
+            text-shadow: 2px 2px 2px rgb(0, 162, 255);
+            border-radius: 30px;
+           
+         
+          justify-items: center;
+          align-items: center;
+         align-content: center;
+           padding: auto;
+          
+            position: absolute;
+            margin: 20px auto;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+        }
+        button{
+            color:white;
+            background-color: greenyellow;
+            display: block;
+            text-align: center;
+            padding: 5px;
+            margin-top: 10px;
+           
+           
+        }
+        img{
+          height: 100px;
+          width:100px;
+          border-radius: 50%;
+          display: flex;
+          text-align: center;
+          background-color: antiquewhite;
+          
+          margin-top: 3px;
+          margin-bottom: 5px;
+          
+
+          
+        }
+    </style>
+    <li>
+    <div class="box">
+        <h1>LOVE PREDICTOR!</h1>
+        <img src="data:image/jpeg;base64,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" alt="">
+        <input type="text"  id="name" placeholder="enter the name">
+        <input type="text" id="name2" placeholder="enter partner name">
+        
+        <button onclick="marrage()">Submit</button>
+        <p id="result"></p>
+    </div>
+    </li> 
+    <script>
+
+        function marrage(){
+             var name1=document.getElementById("name").value;
+             var name2=document.getElementById("name2").value;
+        var love=Math.floor(Math.random()*101);
+        var resultText="";
+        var resultClass="";
+        if (love<=35){
+            resultText=name+" DO NOT TRY";
+            resultClass="fail";
+        }
+        else {
+            resultClass="TRY";
+
+        
+         if (love>=75){
+            resultText=name+" GOOD COMPATIBLITY";
+         }
+         else if (love>=60){
+            resultText=name+" OK OK";
+         }
+         else if (love>=50){
+            resultText=name + "  CHANCE IS RERAR";
+
+         }
+         else{
+            resultText=name+" THINK";
+          }
+        }
+         var resultPara=document.getElementById("result");
+         resultPara.innerHTML=resultText;
+         resultPara.className=resultClass;
+    }
+        
+    </script>
+    
+</body>
+</html>
